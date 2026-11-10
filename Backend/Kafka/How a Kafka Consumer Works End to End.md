@@ -2,7 +2,7 @@
 
 Oct 30, 2026 · @dhruv
 
-Every fact below is checked against the official Apache Kafka 4.3 documentation, linked inline and in Sources. Config defaults are from the Apache Java client reference. Confluent.Kafka (.NET) runs on librdkafka, which keeps its own config reference, so verify defaults there for production.
+Every fact below is checked against the official Apache Kafka 4.3 documentation, linked inline and in Sources. Config defau lts are from the Apache Java client reference. Confluent.Kafka (.NET) runs on librdkafka, which keeps its own config reference, so verify defaults there for production.
 
 ## Core idea: Kafka is a pull model
 
@@ -32,7 +32,7 @@ var config = new ConsumerConfig {
     BootstrapServers = "broker1:9092,broker2:9092",
     GroupId = "order-service"
 };
-```
+_```
 
 The protocol guide describes the client's routine: cycle through the bootstrap URLs until one connects, then fetch cluster metadata. Best practice is two or three hosts, or a load balancer in front of them.
 
